@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MARGE · What We Built and What's Left</title>
+<style>
+  :root {
+    --bg: #f6f4f0;
+    --card: #ffffff;
+    --ink: #1f1d1a;
+    --soft: #6b665e;
+    --rule: #e6e1d8;
+    --green: #2e8540;
+    --green-tint: #e8f3ea;
+    --amber: #a86412;
+    --amber-tint: #fbf1e3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { margin-bottom: 32px; }
+  header p { margin: 0; color: var(--soft); font-size: 15px; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 6px 0 10px; letter-spacing: -0.01em; }
+  .tally { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+  .pill { padding: 6px 14px; border-radius: 999px; font-weight: 600; font-size: 15px; }
+  .pill.done { background: var(--green-tint); color: var(--green); }
+  .pill.todo { background: var(--amber-tint); color: var(--amber); }
+  section.part {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: 24px 26px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 2px rgba(31, 29, 26, 0.05), 0 6px 18px rgba(31, 29, 26, 0.04);
+  }
+  h2 { font-size: 22px; margin: 0 0 4px; display: flex; align-items: center; gap: 10px; }
+  h2 .dot { width: 12px; height: 12px; border-radius: 50%; }
+  .done-part h2 .dot { background: var(--green); }
+  .todo-part h2 .dot { background: var(--amber); }
+  h3 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--soft); margin: 22px 0 8px; font-weight: 650;
+  }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { display: flex; gap: 12px; padding: 7px 0; border-top: 1px solid var(--rule); }
+  li:first-child { border-top: 0; }
+  .box {
+    flex: none; width: 22px; height: 22px; margin-top: 2px; border-radius: 6px;
+    display: grid; place-items: center; font-size: 14px; font-weight: 700;
+  }
+  .done-part .box { background: var(--green); color: #fff; }
+  .todo-part .box { border: 2px solid #cfc8bb; }
+  footer { color: var(--soft); font-size: 14px; text-align: center; margin-top: 32px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p>MARGE office portal · updated 8 December 2026</p>
+    <h1>What we built, and what's left</h1>
+    <p>A simple checklist of the new office website.</p>
+    <div class="tally" id="tally"></div>
+  </header>
+
+  <section class="part done-part">
+    <h2><span class="dot"></span>Done</h2>
+
+    <h3>The basics</h3>
+    <ul>
+      <li><span class="box">✓</span>A new office website that has replaced the old single-page app</li>
+      <li><span class="box">✓</span>It's on the internet, so staff can open it from any office computer</li>
+      <li><span class="box">✓</span>Everyone signs in with their own name and password</li>
+      <li><span class="box">✓</span>Each person only sees the pages they're allowed to see</li>
+      <li><span class="box">✓</span>Too many wrong passwords locks the door for a while</li>
+      <li><span class="box">✓</span>Every sign-in is written down in a record book</li>
+    </ul>
+
+    <h3>Moving the old records in</h3>
+    <ul>
+      <li><span class="box">✓</span>All the old investor records were copied into the new system</li>
+      <li><span class="box">✓</span>We checked that every number came out the same as in the old app</li>
+    </ul>
+
+    <h3>Money pages</h3>
+    <ul>
+      <li><span class="box">✓</span>Capital: a list of every investor and their full money story</li>
+      <li><span class="box">✓</span>Capital Entry: save new money records</li>
+      <li><span class="box">✓</span>Summary: totals by group, office, family and more</li>
+      <li><span class="box">✓</span>RTGS: bank payment letters for each payout date</li>
+      <li><span class="box">✓</span>NOC: who has paid in full, plus making and saving NOC certificates</li>
+      <li><span class="box">✓</span>Invoices: make an invoice and save it</li>
+    </ul>
+
+    <h3>Forms and reports</h3>
+    <ul>
+      <li><span class="box">✓</span>Expense, Investment, Commission and Associate forms</li>
+      <li><span class="box">✓</span>Offer Letter</li>
+      <li><span class="box">✓</span>IFAR checklist and file list</li>
+      <li><span class="box">✓</span>A Reports page where staff can see every form that was sent in</li>
+    </ul>
+
+    <h3>Look and feel</h3>
+    <ul>
+      <li><span class="box">✓</span>A clean, friendly look on every page</li>
+      <li><span class="box">✓</span>A Home page with big money totals and a chart</li>
+      <li><span class="box">✓</span>Icons for every page and a JB logo</li>
+      <li><span class="box">✓</span>Every "Delete" asks "Are you sure?" first</li>
+    </ul>
+
+    <h3>Investor side (new)</h3>
+    <ul>
+      <li><span class="box">✓</span>Investors can make their own account</li>
+      <li><span class="box">✓</span>Investors can pick a scheme and upload a photo of their payment</li>
+      <li><span class="box">✓</span>A staff page to say Yes, Wait, or No to each new investment</li>
+      <li><span class="box">✓</span>The sign-in page now links to investor sign-up</li>
+    </ul>
+  </section>
+
+  <section class="part todo-part">
+    <h2><span class="dot"></span>Still to do</h2>
+
+    <h3>Investor side</h3>
+    <ul>
+      <li><span class="box"></span>Try the investor sign-up from start to finish, together, on screen</li>
+      <li><span class="box"></span>Write the real rules page (it's only placeholder words right now)</li>
+      <li><span class="box"></span>Check with a lawyer before telling the public about it</li>
+      <li><span class="box"></span>Investors upload ID papers, and staff check them</li>
+      <li><span class="box"></span>When staff say "Yes", add the money to the investor's records automatically</li>
+      <li><span class="box"></span>Send emails to investors</li>
+      <li><span class="box"></span>Later: upload the bank statement each night and match payments by themselves</li>
+    </ul>
+
+    <h3>Staff and switching over</h3>
+    <ul>
+      <li><span class="box"></span>Make sign-ins for all staff</li>
+      <li><span class="box"></span>Turn off the old website</li>
+      <li><span class="box"></span>Give everyone new passwords</li>
+    </ul>
+
+    <h3>Small things</h3>
+    <ul>
+      <li><span class="box"></span>Some decisions only the owner can make, about things the old app did oddly</li>
+      <li><span class="box"></span>A few pages still say "Coming soon"</li>
+      <li><span class="box"></span>A PDF for the Capital page</li>
+      <li><span class="box"></span>Put in the real office logo when it arrives</li>
+      <li><span class="box"></span>Approve the finished work so it becomes the main version</li>
+    </ul>
+  </section>
+
+  <footer>MARGE · office portal rebuild</footer>
+</main>
+<script>
+  const done = document.querySelectorAll(".done-part li").length;
+  const todo = document.querySelectorAll(".todo-part li").length;
+  document.getElementById("tally").innerHTML =
+    '<span class="pill done">' + done + " done</span>" +
+    '<span class="pill todo">' + todo + " to do</span>";
+</script>
+</body>
+</html>
